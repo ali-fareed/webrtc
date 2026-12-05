@@ -52,8 +52,8 @@ static jlong JNI_JavaAudioDeviceModule_CreateAudioDeviceModule(
       env, webrtc_env, output_parameters, j_webrtc_audio_track);
   return NativeToJavaPointer(
       CreateAudioDeviceModuleFromInputAndOutput(
-          webrtc_env, AudioDeviceModule::kAndroidJavaAudio, j_use_stereo_input,
-          j_use_stereo_output, kHighLatencyModeDelayEstimateInMilliseconds,
+          webrtc_env, AudioDeviceModule::kAndroidJavaAudio, j_use_stereo_output,
+          j_use_stereo_input, kHighLatencyModeDelayEstimateInMilliseconds,
           std::move(audio_input), std::move(audio_output))
           .release());
 }
